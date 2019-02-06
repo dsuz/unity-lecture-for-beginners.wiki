@@ -140,8 +140,9 @@
 
 - 書籍
 - 図書館を使おう
+- イベント
+  - [TECHPLAY](https://techplay.jp/)
 - サイト
   - [はじめての Unity](https://unity3d.com/jp/learn/tutorials/projects/hajiuni/creating-a-project?playlist=45986)
   - [Unity チュートリアル 2D シューティング](https://github.com/unity3d-jp-tutorials/2d-shooting-game/wiki)
   - [teratail](https://teratail.com/)
-  - [TECHPLAY](https://techplay.jp/)
