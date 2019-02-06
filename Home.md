@@ -1,4 +1,3 @@
-Welcome to the unity-lecture-for-beginners wiki!
 # はじめに～自己紹介
 
 - 名前
