@@ -125,9 +125,9 @@
 - 検索窓 (Hierarchy, Project)
 - ファイルリストのスライダー (Project, オブジェクト ピッカー)
 - ラベルのドラッグ (Inspector)
-- Inspector の歯車アイコン
-- ウインドウのロック (Inspector, etc.)
-- 更新されて保存されていないものには名前の右に * がつく (Scene)
+- Inspector の歯車アイコン（[コンポーネントのコンテキストメニューコマンド](https://docs.unity3d.com/ja/current/Manual/UsingComponents.html)）
+- [ウインドウのロック (Inspector, etc.)](https://docs.unity3d.com/ja/current/Manual/InspectorOptions.html)
+- 更新されて保存されていないものには名前の右に * がつく (Scene, Visual Studio)
 
 # 重要な用語
 
