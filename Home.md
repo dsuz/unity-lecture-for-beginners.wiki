@@ -66,50 +66,50 @@
 
 最低限のゲームを作ってみましょう。
 
-1. File メニュー > New Scene を選んで新しいシーンを作り、Breakout として保存する
-1. 壁で囲む
-  1. /Assets/Standard Assets/2D/Prefabs/Platform36x01 を上と左右の壁を作るように配置し、UpperWall, LeftWall, RightWall と名付ける
-1. ボールを作る
-  1. GameObject メニュー > 2D Object > Sprite を選んで名前を Ball にする
-  1. Ball オブジェクトに以下の設定をする
-  1. Sprite Renderer コンポーネントの Sprite に BallSprite をアサインする
-  1. Transform - Scale を (0.7, 0.7, 1) に変更する
-  1. Add Component をクリックして Rigidbody 2D を追加し、以下の設定をする
-    1. Gravity Scale: 0
-  1. Add Component をクリックして Circle Collider 2D を追加し、以下の設定をする
-    1. Radius: 0.43
-  1. Assets メニュー > Create > C# Script を選んでファイルを作り、名前を BallController に変える
-    1. BallController が /Assets/ の直下にない場合は、ドラッグ＆ドロップして  /Assets/ 直下に移動する
-    1. BallController をダブルクリックして Visual Studio を開き、[BallController](https://github.com/dsuz/unity-lecture-for-beginners/blob/a3f2baa45223dba8086f4afc10b4b13cba856e78/Assets/BallController.cs) の内容をコピペする
-    1. Add Component をクリックして BallController を追加する
-  1. Assets メニュー > Create > Physics Material 2D を選んで新たなアセットを作り、以下のように設定する
-    1. 場所: /Assets/ の直下
-    1. 名前: Solid
-    1. Friction: 0
-    1. Bounciness: 1
-  1. Ball オブジェクトの Rididbody 2D コンポーネント内にある Material に Solid をアサインする
-1. ここまでで一度実行し、ボールが動いて跳ね返ることを確認する
-1. パドルを作る
-  1. /Assets/Standard Assets/2D/Prefabs/Platform04x01 を画面に配置し、名前を Paddle に変える
-  1. Hierarchy で Paddle を展開し、２つある Slider を２つとも削除する
-  1. Paddle オブジェクトに Rigidbocy 2D コンポーネントを追加し、次のように設定する
-    1. Gravity Scale: 0
-    1. Constraints: Freeze Position：Y, Freeze Rotation にチェックを入れる
-  1. Assets メニュー > Create > C# Script を選んでファイルを作り、名前を PaddleController に変える
-  1. PaddleController をダブルクリックして Visual Studio を開き、[PaddleController](https://github.com/dsuz/unity-lecture-for-beginners/blob/a3f2baa45223dba8086f4afc10b4b13cba856e78/Assets/PaddleController.cs) の内容をコピペする
-  1. Paddle オブジェクトに PaddleController コンポーネントを追加する
-1. ここまでで一度実行し、パドルが動くことを確認する
-1. ブロックを作る
-  1. /Assets/Standard Assets/2D/Prefabs/Platform04x01 を画面に配置する
-  1. Platform04x01 の子オブジェクト Collider と PrototypeWhite04x01 を外に出し、PrototypeWhite04x01 を Collider の子オブジェクトにする
-  1. Platform04x01 オブジェクトを削除し、Collider オブジェクトの名前を Block にする
-  1. Assets メニュー > Create > C# Script を選んでファイルを作り、名前を BlockController に変える
-  1. BlockController をダブルクリックして Visual Studio を開き、[BlockController](https://github.com/dsuz/unity-lecture-for-beginners/blob/f4a96268a5ac473fc5564a6cfd64d03b93c37f2f/Assets/BlockController.cs) の内容をコピペする
-  1. Block オブジェクトに BlockController コンポーネントを追加する
-1. ここまでで一度実行し、ブロックにボールが当たると消えることを確認する
-1. ブロックを並べる
-  1. Block オブジェクトを複製して適当に並べる
-1. 実行してブロック崩しができることを確認する
+- File メニュー > New Scene を選んで新しいシーンを作り、Breakout として保存する
+- 壁で囲む
+  - /Assets/Standard Assets/2D/Prefabs/Platform36x01 を上と左右の壁を作るように配置し、UpperWall, LeftWall, RightWall と名付ける
+- ボールを作る
+  - GameObject メニュー > 2D Object > Sprite を選んで名前を Ball にする
+  - Ball オブジェクトに以下の設定をする
+  - Sprite Renderer コンポーネントの Sprite に BallSprite をアサインする
+  - Transform - Scale を (0.7, 0.7, 1) に変更する
+  - Add Component をクリックして Rigidbody 2D を追加し、以下の設定をする
+    - Gravity Scale: 0
+  - Add Component をクリックして Circle Collider 2D を追加し、以下の設定をする
+    - Radius: 0.43
+  - Assets メニュー > Create > C# Script を選んでファイルを作り、名前を BallController に変える
+    - BallController が /Assets/ の直下にない場合は、ドラッグ＆ドロップして  /Assets/ 直下に移動する
+    - BallController をダブルクリックして Visual Studio を開き、[BallController](https://github.com/dsuz/unity-lecture-for-beginners/blob/a3f2baa45223dba8086f4afc10b4b13cba856e78/Assets/BallController.cs) の内容をコピペする
+    - Add Component をクリックして BallController を追加する
+  - Assets メニュー > Create > Physics Material 2D を選んで新たなアセットを作り、以下のように設定する
+    - 場所: /Assets/ の直下
+    - 名前: Solid
+    - Friction: 0
+    - Bounciness: 1
+  - Ball オブジェクトの Rididbody 2D コンポーネント内にある Material に Solid をアサインする
+- ここまでで一度実行し、ボールが動いて跳ね返ることを確認する
+- パドルを作る
+  - /Assets/Standard Assets/2D/Prefabs/Platform04x01 を画面に配置し、名前を Paddle に変える
+  - Hierarchy で Paddle を展開し、２つある Slider を２つとも削除する
+  - Paddle オブジェクトに Rigidbocy 2D コンポーネントを追加し、次のように設定する
+    - Gravity Scale: 0
+    - Constraints: Freeze Position：Y, Freeze Rotation にチェックを入れる
+  - Assets メニュー > Create > C# Script を選んでファイルを作り、名前を PaddleController に変える
+  - PaddleController をダブルクリックして Visual Studio を開き、[PaddleController](https://github.com/dsuz/unity-lecture-for-beginners/blob/a3f2baa45223dba8086f4afc10b4b13cba856e78/Assets/PaddleController.cs) の内容をコピペする
+  - Paddle オブジェクトに PaddleController コンポーネントを追加する
+- ここまでで一度実行し、パドルが動くことを確認する
+- ブロックを作る
+  - /Assets/Standard Assets/2D/Prefabs/Platform04x01 を画面に配置する
+  - Platform04x01 の子オブジェクト Collider と PrototypeWhite04x01 を外に出し、PrototypeWhite04x01 を Collider の子オブジェクトにする
+  - Platform04x01 オブジェクトを削除し、Collider オブジェクトの名前を Block にする
+  - Assets メニュー > Create > C# Script を選んでファイルを作り、名前を BlockController に変える
+  - BlockController をダブルクリックして Visual Studio を開き、[BlockController](https://github.com/dsuz/unity-lecture-for-beginners/blob/f4a96268a5ac473fc5564a6cfd64d03b93c37f2f/Assets/BlockController.cs) の内容をコピペする
+  - Block オブジェクトに BlockController コンポーネントを追加する
+- ここまでで一度実行し、ブロックにボールが当たると消えることを確認する
+- ブロックを並べる
+  - Block オブジェクトを複製して適当に並べる
+- 実行してブロック崩しができることを確認する
 
 # 既存のプロジェクトを開く
 
