@@ -79,7 +79,7 @@
     - Radius: 0.43
   - Assets メニュー > Create > C# Script を選んでファイルを作り、名前を BallController に変える
     - BallController が /Assets/ の直下にない場合は、ドラッグ＆ドロップして  /Assets/ 直下に移動する
-    - BallController をダブルクリックして Visual Studio を開き、[BallController](https://github.com/dsuz/unity-lecture-for-beginners/blob/283453c09465abc5699026fbe80a5f4d10ba4c52/Assets/BallController.cs) の内容をコピペする
+    - BallController をダブルクリックして Visual Studio を開き、[BallController](https://github.com/dsuz/unity-lecture-for-beginners/blob/a3f2baa45223dba8086f4afc10b4b13cba856e78/Assets/BallController.cs) の内容をコピペする
     - Add Component をクリックして BallController を追加する
   - Assets メニュー > Create > Physics Material 2D を選んで新たなアセットを作り、以下のように設定する
     - 場所: /Assets/ の直下
@@ -95,7 +95,7 @@
     - Gravity Scale: 0
     - Constraints: Freeze Position：Y, Freeze Rotation にチェックを入れる
   - Assets メニュー > Create > C# Script を選んでファイルを作り、名前を PaddleController に変える
-  - PaddleController をダブルクリックして Visual Studio を開き、[PaddleController](https://github.com/dsuz/unity-lecture-for-beginners/blob/f4a96268a5ac473fc5564a6cfd64d03b93c37f2f/Assets/PaddleController.cs) の内容をコピペする
+  - PaddleController をダブルクリックして Visual Studio を開き、[PaddleController](https://github.com/dsuz/unity-lecture-for-beginners/blob/a3f2baa45223dba8086f4afc10b4b13cba856e78/Assets/PaddleController.cs) の内容をコピペする
   - Paddle オブジェクトに PaddleController コンポーネントを追加する
 - ここまでで一度実行し、パドルが動くことを確認する
 - ブロックを作る
