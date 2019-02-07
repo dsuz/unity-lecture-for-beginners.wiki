@@ -27,7 +27,8 @@
 
 参考
 
-1. [シーンビューの操作](https://docs.unity3d.com/jp/current/Manual/SceneViewNavigation.html)（ここではハンドツールの使い方が特に重要）
+1. [シーンビューの操作](https://docs.unity3d.com/jp/current/Manual/SceneViewNavigation.html)
+1. [ゲームオブジェクトの配置](https://docs.unity3d.com/ja/2018.1/Manual/PositioningGameObjects.html)
 1. [横スクロール2Dアクションゲームを作るのに便利そうなPlatformerCharacter2Dの使い方](http://tsubakit1.hateblo.jp/entry/2014/10/11/233000)（やや難しい）
 1. [【Unity】2Dカメラを制御する奴を試作した日記](http://tsubakit1.hateblo.jp/entry/2015/09/28/044952)（やや難しい）
 
